@@ -1,0 +1,39 @@
+{
+  "scrape_date": "2026-11-29",
+  "scraped_at": "2026-11-29T12:53:48.938563-03:00",
+  "total_news": 4,
+  "news": [
+    {
+      "title": "Inter Miami desperdició un año de Messi: las decisiones detrás del fracaso en los Playoffs de la MLS",
+      "description": "El último campeón perdió los dos partidos ante Columbus Crew y quedó eliminado en primera ronda, sin marcar un gol",
+      "url": "https://www.lanacion.com.ar/deportes/futbol/inter-miami-desperdicio-un-ano-de-messi-las-decisiones-detras-del-fracaso-en-los-playoffs-de-la-mls-nid28112026/",
+      "source": "La Nacion",
+      "published_at": "2026-11-28T14:44:54Z",
+      "category": "seleccion"
+    },
+    {
+      "title": "Se cerró el 2026 de Lionel Messi: de la brillantez en el Mundial al adiós a la selección y un Inter Miami que lo frustró",
+      "description": "Su equipo volvió a caer con Columbus y quedó eliminado de la MLS; con 39 años tuvo números destacados y una Copa del Mundo inolvidable",
+      "url": "https://www.lanacion.com.ar/deportes/futbol/se-cerro-el-2026-de-lionel-messi-de-la-brillantez-en-el-mundial-al-adios-a-la-seleccion-y-un-inter-nid28112026/",
+      "source": "La Nacion",
+      "published_at": "2026-11-28T12:04:53Z",
+      "category": "seleccion"
+    },
+    {
+      "title": "¡Calientan el partido! Aficionados argentinos se burlan de México previo al duelo del Mundial Sub-17",
+      "description": "Seguidores de la Albiceleste lanzaron provocaciones en redes sociales tras conocer a su rival en los Dieciseisavos de Final",
+      "url": "https://www.record.com.mx/historia/calientan-el-partido-aficionados-argentinos-se-burlan-de-mexico-previo-al-duelo-del-mundial-sub-17-2026112804463213196",
+      "source": "Record.com.mx",
+      "published_at": "2026-11-28T04:46:32Z",
+      "category": "seleccion"
+    },
+    {
+      "title": "Elon Musk ya ha empezado a construir la fábrica de chips más grande del mundo: 9,3 millones de metros cuadrados para fabricar tecnología diminuta",
+      "description": "Elon Musk ha puesto en marcha uno de sus proyectos industriales más ambiciosos hasta la fecha: Terafab, una gigantesca fábrica de semiconductores de Tesla y SpaceX que, si alcanza las dimensiones prev",
+      "url": "https://www.motorpasion.com/tesla/elon-musk-ha-empezado-a-construir-fabrica-chips-grande-mundo-9-3-millones-metros-cuadrados-para-fabricar-tecnologia-diminuta",
+      "source": "Motorpasión",
+      "published_at": "2026-11-28T13:02:00Z",
+      "category": "seleccion"
+    }
+  ]
+}
