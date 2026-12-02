@@ -1,0 +1,63 @@
+{
+  "scrape_date": "2026-12-02",
+  "scraped_at": "2026-12-02T00:41:50.638751-03:00",
+  "total_news": 7,
+  "news": [
+    {
+      "title": "Ricardo Centurión, exjugador de Liga MX, se burla de la eliminación de México Sub-17: ‘Sigan mirando El Chavo’",
+      "description": "Ricardo Centurión se burló de México tras su eliminación ante Argentina en el Mundial Sub-17. Esto dijo el exjugador del Atlético de San Luis.",
+      "url": "https://www.elfinanciero.com.mx/deportes/2026/11/30/ricardo-centurion-exjugador-del-atletico-san-luis-en-liga-mx-se-burla-de-mexico-sub-17-tras-eliminacion/",
+      "source": "El Financiero",
+      "published_at": "2026-12-01T02:13:37Z",
+      "category": "seleccion"
+    },
+    {
+      "title": "Jürgen Castañeda señala el gran problema del futbol mexicano tras eliminación ante Argentina",
+      "description": "El entrenador del Tricolor cuestionó el desarrollo futbolístico del país y la mentalidad de los jugadores juveniles",
+      "url": "https://www.record.com.mx/historia/jurgen-castaneda-senala-el-gran-problema-del-futbol-mexicano-2026113023450746835",
+      "source": "Record.com.mx",
+      "published_at": "2026-11-30T23:43:04Z",
+      "category": "seleccion"
+    },
+    {
+      "title": "Argentina eliminó a México y Ricardo Centurión no perdonó, así se burló del Tricolor",
+      "description": "Ricardo Centurión, exjugador del Atlético de San Luis, aprovechó la goleada de Argentina por 4-1 para lanzar una provocación contra el futbol mexicano",
+      "url": "https://www.record.com.mx/historia/argentina-elimino-a-mexico-y-ricardo-centurion-no-perdono-asi-se-burlo-del-tricolor-2026113023401471182",
+      "source": "Record.com.mx",
+      "published_at": "2026-11-30T23:40:14Z",
+      "category": "seleccion"
+    },
+    {
+      "title": "La agenda de la TV y streaming del martes: Premier League, Copa Italia, Copa Alemania, Mundial Sub 17 y Mundial de natación",
+      "description": "La actividad deportiva disponible a través de las pantallas",
+      "url": "https://www.lanacion.com.ar/deportes/futbol/la-agenda-de-la-tv-y-streaming-del-martes-premier-league-copa-italia-copa-alemania-mundial-sub-17-y-nid30112026/",
+      "source": "La Nacion",
+      "published_at": "2026-11-30T23:00:00Z",
+      "category": "mundial"
+    },
+    {
+      "title": "El fútbol uruguayo despide a otro mundialista: Danubio anunció el retiro de Sebastián “Papelito” Fernández",
+      "description": "El equipo franjeado oficializó que el delantero de 41 años pondrá punto final a su carrera profesional una vez que finalice su participación en la Copa AUF Uruguay.",
+      "url": "https://www.elpais.com.uy/ovacion/futbol/el-futbol-uruguayo-despide-a-otro-mundialista-danubio-anuncio-el-retiro-de-sebastian-papelito-fernandez",
+      "source": "Diario EL PAIS Uruguay",
+      "published_at": "2026-11-30T15:29:13Z",
+      "category": "mundial"
+    },
+    {
+      "title": "Manos que hicieron historia: el récord con el que Fernando Muslera se retiró del fútbol y su legado mundial",
+      "description": "Dejó huella en Turquía, en Argentina y marcó una época defendiendo el arco de Uruguay. Tras tomar la decisión de colgar los guantes, el arquero cerró una etapa con muchos logros.",
+      "url": "https://www.elpais.com.uy/ovacion/futbol/manos-que-hicieron-historia-el-record-con-el-que-fernando-muslera-se-retiro-del-futbol-y-su-legado-mundial",
+      "source": "Diario EL PAIS Uruguay",
+      "published_at": "2026-11-30T06:20:00Z",
+      "category": "seleccion"
+    },
+    {
+      "title": "El Andorra se mete en la tercera ronda pero necesita de la prórroga",
+      "description": "\"Antes los futbolistas éramos más duros. Hoy en día todo les afecta\", asegura el técnico del Málaga",
+      "url": "https://www.marca.com/futbol/copa-rey/2026/12/01/andorra-mete-tercera-ronda-necesita-prorroga.html",
+      "source": "Fútbol",
+      "published_at": "2026-12-01T21:55:16",
+      "category": "general"
+    }
+  ]
+}
