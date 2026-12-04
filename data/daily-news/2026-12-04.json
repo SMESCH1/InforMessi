@@ -1,0 +1,71 @@
+{
+  "scrape_date": "2026-12-04",
+  "scraped_at": "2026-12-04T12:26:24.421447-03:00",
+  "total_news": 8,
+  "news": [
+    {
+      "title": "Argentina vs. Croacia, en vivo, en el Mundial Sub 17 de Qatar",
+      "description": "Se enfrentan en la cancha 5 del Complejo Aspire Zone por los octavos de final; televisan TyC Sports, DSports y TV Pública",
+      "url": "https://www.lanacion.com.ar/deportes/futbol/argentina-vs-croacia-en-vivo-en-el-mundial-sub-17-de-qatar-nid03122026/",
+      "source": "La Nacion",
+      "published_at": "2026-12-03T13:44:22Z",
+      "category": "seleccion"
+    },
+    {
+      "title": "Freestyle World Cup 2026: Fechas, sedes, selecciones y batallas del Mundial",
+      "description": "Los mejores exponentes de las batallas de rap competirán del 4 al 12 de diciembre en Colombia, Venezuela y México",
+      "url": "https://www.record.com.mx/historia/freestyle-world-cup-2026-fechas-sedes-selecciones-y-batallas-del-mundial-2026120305164303204",
+      "source": "Record.com.mx",
+      "published_at": "2026-12-03T12:00:00Z",
+      "category": "mundial"
+    },
+    {
+      "title": "Argentina vs Croacia, por el Mundial Sub 17",
+      "description": "La Selección juvenil dirigida por Diego Placente enfrenta al conjunto crotata en Qatar buscando la clasificación a cuartos de final. El encuentro podrá verse en vivo por la pantalla de TyC Sports, DSp",
+      "url": "https://442.perfil.com/noticias/seleccion-argentina/argentina-vs-croacia-por-el-mundial-sub-17.phtml",
+      "source": "Perfil.com",
+      "published_at": "2026-12-03T11:33:14Z",
+      "category": "seleccion"
+    },
+    {
+      "title": "Anoeta no será sede del Mundial de Fútbol de 2030",
+      "description": "Donostia ha renunciado hoy a ser una de las sedes españolas del Mundial de Fútbol 2030 por las \"importantes afecciones\" que ocasionaría a su \"vida cotidiana\", unos gastos estimados \"por encima de 36 m",
+      "url": "https://www.mundodeportivo.com/futbol/athletic-bilbao/20261203/1004258817/anoeta-no-sera-sede-mundial-futbol-2030.html",
+      "source": "Mundodeportivo.com",
+      "published_at": "2026-12-03T14:34:23Z",
+      "category": "mundial"
+    },
+    {
+      "title": "Copa Argentina: Boca Juniors se coronó campeón al golear a Platense 3-0 en la final",
+      "description": "Con Lozano y Merentiel como titulares, el equipo xeneize venció 3-0 al de Martín Barrios y Nicolás López, que fue suplente.",
+      "url": "https://www.montevideo.com.uy/Deportes/Copa-Argentina-Boca-Juniors-se-corono-campeon-al-golear-a-Platense-3-0-en-la-final-uc984304",
+      "source": "Montevideo.com.uy",
+      "published_at": "2026-12-03T03:00:00Z",
+      "category": "seleccion"
+    },
+    {
+      "title": "Así quedó la tabla de campeones de la Copa Argentina, tras el título de Boca",
+      "description": "El xeneize se consagró por quinta vez en el certamen más federal del país; en la final goleó a Platense por 3 a 0 con goles de Sebastián Villa, Alan Velasco y Adam Bareiro",
+      "url": "https://www.lanacion.com.ar/deportes/futbol/asi-quedo-la-tabla-de-campeones-de-la-copa-argentina-tras-el-titulo-de-boca-nid02122026/",
+      "source": "La Nacion",
+      "published_at": "2026-12-03T02:21:50Z",
+      "category": "seleccion"
+    },
+    {
+      "title": "Aburto, tras la renuncia de Donostia al Mundial de 2030: “No me han gustado las formas”",
+      "description": "El alcalde confirma que Bilbao seguirá adelante con su candidatura",
+      "url": "https://www.marca.com/futbol/athletic/2026/12/04/aburto-renuncia-donostia-mundial-2030-me-han-gustado-formas.html",
+      "source": "Fútbol",
+      "published_at": "2026-12-04T14:33:53",
+      "category": "mundial"
+    },
+    {
+      "title": "Liverpool, PSG y LaLiga: la apuesta de Haier por el fútbol de los número uno",
+      "description": "La estrategia internacional de la compañía une su alianza con dos gigantes europeos y su vínculo con el campeonato español bajo una misma idea: competir siempre al máximo nivel",
+      "url": "https://www.marca.com/futbol/2026/12/04/liverpool-psg-laliga-apuesta-haier-futbol-numero.html",
+      "source": "Fútbol",
+      "published_at": "2026-12-04T12:08:20",
+      "category": "general"
+    }
+  ]
+}
