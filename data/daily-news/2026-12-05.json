@@ -1,0 +1,87 @@
+{
+  "scrape_date": "2026-12-05",
+  "scraped_at": "2026-12-05T12:57:58.786955-03:00",
+  "total_news": 10,
+  "news": [
+    {
+      "title": "FMF destaca eliminación de multipropiedad y presenta balance de la Selección Mexicana",
+      "description": "Mikel Arriola encabezó la última sesión del Comité Ejecutivo de 2026; se revisaron resultados deportivos y los objetivos del futbol mexicano",
+      "url": "https://www.record.com.mx/historia/fmf-destaca-eliminacion-de-multipropiedad-y-presenta-balance-de-la-seleccion-mexicana-2026120400024160603",
+      "source": "Record.com.mx",
+      "published_at": "2026-12-04T00:02:41Z",
+      "category": "seleccion"
+    },
+    {
+      "title": "Enrique Macaya Márquez, distinguido como “Académico Honorario” por la Academia Nacional de Periodismo",
+      "description": "A los 92 años, el periodista que cubrió 18 mundiales fue condecorado por su trayectoria en la Biblioteca Nacional",
+      "url": "https://www.lanacion.com.ar/deportes/futbol/enrique-macaya-marquez-distinguido-como-academico-honorario-por-la-academia-nacional-de-periodismo-nid03122026/",
+      "source": "La Nacion",
+      "published_at": "2026-12-03T19:14:15Z",
+      "category": "mundial"
+    },
+    {
+      "title": "La Selección Argentina enfrentará a España en cuartos del Mundial Sub-17: día y horario del partido",
+      "description": "La Selección de España venció ajustadamente a Irlanda y será rival de Argentina en los cuartos de final del Mundial Sub-17.\n Leer más",
+      "url": "https://442.perfil.com/noticias/seleccion-argentina/la-seleccion-argentina-enfrentara-a-espana-en-cuartos-del-mundial-sub-17-dia-y-horario-del-partido.phtml",
+      "source": "Perfil.com",
+      "published_at": "2026-12-03T18:53:37Z",
+      "category": "seleccion"
+    },
+    {
+      "title": "Kendall Waston le dedica un mensaje a su esposa, Priscila Robles, hablándole como cliente y admirador: vea todo lo que dijo",
+      "description": "Kendall Waston mostró un video de Priscila Robles como agente FIFA y se inspiró para expresarle lo que piensa.",
+      "url": "https://www.nacion.com/puro-deporte/kendall-waston-le-dedica-un-mensaje-a-su-esposa/65VCW6F46NHMTP4V2KYF3UIHAQ/story/",
+      "source": "Nacion.com",
+      "published_at": "2026-12-03T23:34:57Z",
+      "category": "mundial"
+    },
+    {
+      "title": "Leandro Lezkano, el árbitro argentino que emigró para cumplir su sueño en la ACB: \"Tuve que volver a empezar, fue duro, pero mereció la pena\"",
+      "description": "En un 'rookie' de 44 años que ya dirigió en Juegos Olímpicos y Mundiales, pero que hace cinco compaginaba Euroliga con partidos en Autonómica catalana. El argentino empezó casi de cero como un plan fa",
+      "url": "https://www.elmundo.es/deportes/baloncesto/liga-endesa/2026/12/03/6b118711fdddff364f8b4596.html",
+      "source": "El Mundo",
+      "published_at": "2026-12-03T21:43:55Z",
+      "category": "mundial"
+    },
+    {
+      "title": "Franco Colapinto fue 13º en la qualy de Abu Dhabi, la última de 2026",
+      "description": "El piloto argentino no pudo alcanzar la Q3 en la fecha de cierre de la 77ª temporada de Fórmula 1. Pierre Gasly fue un poco más rápido y ocupó el 11º puesto.",
+      "url": "https://www.espn.com.ar/deporte-motor/f1/nota/_/id/17604234/franco-colapinto-fue-13º-en-la-qualy-de-abu-dhabi-la-ultima-de-2026",
+      "source": "www.espn.com.ar - TOP",
+      "published_at": "2026-12-05T16:58:16",
+      "category": "mundial"
+    },
+    {
+      "title": "¡EN VIVO! Con Los Pumas 7's, seguí toda la acción del Seven de Ciudad del Cabo",
+      "description": "Toda la actividad en la segunda etapa del Circuito Mundial de Seven 2026/27.",
+      "url": "https://www.espn.com.ar/rugby/nota/_/id/17601994/rugby-argentina-los-pumas-7s-seven-ciudad-del-cabo-vivo-resultados-circuito-mundial",
+      "source": "www.espn.com.ar - TOP",
+      "published_at": "2026-12-05T16:45:10",
+      "category": "mundial"
+    },
+    {
+      "title": "Horarios de Los Pumas 7's: cuándo juegan en el Seven de Ciudad del Cabo",
+      "description": "El conjunto albiceleste se medirá frente a España, Sudáfrica y Australia.",
+      "url": "https://www.espn.com.ar/rugby/nota/_/id/17585051/rugby-los-pumas-7s-ciudad-del-cabo-horarios-dias-cuando-juegan-argentina-circuito-mundial",
+      "source": "www.espn.com.ar - TOP",
+      "published_at": "2026-12-05T16:45:10",
+      "category": "seleccion"
+    },
+    {
+      "title": "El fixture y todos los resultados del Seven de Ciudad del Cabo",
+      "description": "Todo el cronograma de un nuevo fin de semana de competencia en el Circuito Mundial de Seven 2026/27.",
+      "url": "https://www.espn.com.ar/rugby/nota/_/id/17598265/rugby-argentina-los-pumas-7s-seven-ciudad-del-cabo-fixture-resultados-circuito-mundial",
+      "source": "www.espn.com.ar - TOP",
+      "published_at": "2026-12-05T16:45:10",
+      "category": "mundial"
+    },
+    {
+      "title": "¡EN VIVO! El minuto a minuto de Franco Colapinto en la Clasificación del GP de Abu Dhabi 2026",
+      "description": "La cobertura de ESPN.com de la participación del representante argentino en la máxima categoría del automovilismo mundial.",
+      "url": "https://www.espn.com.ar/deporte-motor/f1/nota/_/id/17603646/colapinto-en-vivo-gp-abu-dhabi-yas-marina-carrera-f1-2026",
+      "source": "www.espn.com.ar - TOP",
+      "published_at": "2026-12-05T15:43:05",
+      "category": "mundial"
+    }
+  ]
+}
