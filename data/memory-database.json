@@ -1,0 +1,1270 @@
+{
+  "version": "1.0",
+  "created_at": "2026-03-25T00:00:00",
+  "last_updated": "2026-07-07T12:50:08.886640-03:00",
+  "players_used": {
+    "Messi": [
+      "2026-03-26",
+      "2026-03-28",
+      "2026-03-29",
+      "2026-03-30",
+      "2026-03-31",
+      "2026-04-03",
+      "2026-04-06",
+      "2026-04-24",
+      "2026-04-25",
+      "2026-05-02",
+      "2026-05-10",
+      "2026-05-18",
+      "2026-05-20",
+      "2026-05-22",
+      "2026-05-27",
+      "2026-05-28",
+      "2026-05-30",
+      "2026-06-09",
+      "2026-06-15",
+      "2026-06-16",
+      "2026-06-18",
+      "2026-06-19",
+      "2026-06-20",
+      "2026-06-21",
+      "2026-06-30",
+      "2026-07-07"
+    ],
+    "Scaloni": [
+      "2026-04-01",
+      "2026-04-06",
+      "2026-04-11",
+      "2026-04-17",
+      "2026-05-02",
+      "2026-05-06",
+      "2026-05-15",
+      "2026-05-19",
+      "2026-05-20",
+      "2026-05-21",
+      "2026-05-28",
+      "2026-05-29",
+      "2026-05-30",
+      "2026-05-31",
+      "2026-06-01",
+      "2026-06-06",
+      "2026-06-10",
+      "2026-06-11",
+      "2026-06-14"
+    ],
+    "Di María": [
+      "2026-04-10",
+      "2026-05-01",
+      "2026-05-30"
+    ],
+    "Martínez": [
+      "2026-04-11",
+      "2026-04-14",
+      "2026-05-16"
+    ],
+    "Lautaro": [
+      "2026-04-14"
+    ],
+    "Dibu": [
+      "2026-04-14"
+    ],
+    "Enzo": [
+      "2026-04-20",
+      "2026-04-26",
+      "2026-05-16",
+      "2026-05-27",
+      "2026-06-02",
+      "2026-06-04",
+      "2026-06-06"
+    ],
+    "Fernández": [
+      "2026-04-20"
+    ],
+    "Paredes": [
+      "2026-04-21"
+    ],
+    "Romero": [
+      "2026-04-27"
+    ],
+    "Molina": [
+      "2026-05-12"
+    ],
+    "De Paul": [
+      "2026-05-24"
+    ],
+    "Lo Celso": [
+      "2026-05-29",
+      "2026-05-30"
+    ],
+    "Álvarez": [
+      "2026-06-05"
+    ]
+  },
+  "weekly_sections": {
+    "seleccion_mundiales": [
+      "2026-03-27",
+      "2026-03-30",
+      "2026-04-03",
+      "2026-04-06",
+      "2026-04-10",
+      "2026-04-13",
+      "2026-04-17",
+      "2026-04-20",
+      "2026-04-24",
+      "2026-04-27",
+      "2026-05-01",
+      "2026-05-04",
+      "2026-05-08",
+      "2026-05-11",
+      "2026-05-15",
+      "2026-05-18",
+      "2026-05-22",
+      "2026-05-25",
+      "2026-05-29",
+      "2026-06-01",
+      "2026-06-05",
+      "2026-06-08",
+      "2026-06-12",
+      "2026-06-15",
+      "2026-06-19",
+      "2026-06-22",
+      "2026-06-26",
+      "2026-06-29",
+      "2026-07-03",
+      "2026-07-06"
+    ],
+    "jugador_scaloneta": [
+      "2026-03-26",
+      "2026-03-31",
+      "2026-04-02",
+      "2026-04-07",
+      "2026-04-09",
+      "2026-04-14",
+      "2026-04-16",
+      "2026-04-21",
+      "2026-04-23",
+      "2026-04-28",
+      "2026-04-30",
+      "2026-05-05",
+      "2026-05-07",
+      "2026-05-12",
+      "2026-05-14",
+      "2026-05-19",
+      "2026-05-21",
+      "2026-05-26",
+      "2026-05-28",
+      "2026-06-02",
+      "2026-06-04",
+      "2026-06-09",
+      "2026-06-11",
+      "2026-06-16",
+      "2026-06-18",
+      "2026-06-23",
+      "2026-06-25",
+      "2026-06-30",
+      "2026-07-02",
+      "2026-07-07"
+    ],
+    "dato_mundialista": [
+      "2026-03-28",
+      "2026-04-04",
+      "2026-04-11",
+      "2026-04-18",
+      "2026-04-25",
+      "2026-05-02",
+      "2026-05-09",
+      "2026-05-16",
+      "2026-05-23",
+      "2026-05-30",
+      "2026-06-06",
+      "2026-06-13",
+      "2026-06-20",
+      "2026-06-27",
+      "2026-07-04"
+    ],
+    "dato_pais_sede": [
+      "2026-03-29",
+      "2026-04-05",
+      "2026-04-12",
+      "2026-04-19",
+      "2026-04-26",
+      "2026-05-03",
+      "2026-05-10",
+      "2026-05-17",
+      "2026-05-24",
+      "2026-05-31",
+      "2026-06-07",
+      "2026-06-14",
+      "2026-06-21",
+      "2026-06-28",
+      "2026-07-05"
+    ]
+  },
+  "topics_mentioned": {
+    "mundial": [
+      "2026-03-26",
+      "2026-03-27",
+      "2026-03-28",
+      "2026-03-29",
+      "2026-03-30",
+      "2026-03-31",
+      "2026-04-01",
+      "2026-04-02",
+      "2026-04-03",
+      "2026-04-04",
+      "2026-04-05",
+      "2026-04-06",
+      "2026-04-07",
+      "2026-04-08",
+      "2026-04-09",
+      "2026-04-10",
+      "2026-04-11",
+      "2026-04-12",
+      "2026-04-13",
+      "2026-04-14",
+      "2026-04-15",
+      "2026-04-16",
+      "2026-04-17",
+      "2026-04-18",
+      "2026-04-19",
+      "2026-04-20",
+      "2026-04-21",
+      "2026-04-22",
+      "2026-04-23",
+      "2026-04-24",
+      "2026-04-25",
+      "2026-04-26",
+      "2026-04-27",
+      "2026-04-28",
+      "2026-04-29",
+      "2026-04-30",
+      "2026-05-01",
+      "2026-05-02",
+      "2026-05-03",
+      "2026-05-04",
+      "2026-05-05",
+      "2026-05-06",
+      "2026-05-07",
+      "2026-05-08",
+      "2026-05-09",
+      "2026-05-10",
+      "2026-05-11",
+      "2026-05-12",
+      "2026-05-13",
+      "2026-05-14",
+      "2026-05-15",
+      "2026-05-16",
+      "2026-05-17",
+      "2026-05-18",
+      "2026-05-19",
+      "2026-05-20",
+      "2026-05-21",
+      "2026-05-22",
+      "2026-05-23",
+      "2026-05-24",
+      "2026-05-25",
+      "2026-05-26",
+      "2026-05-27",
+      "2026-05-28",
+      "2026-05-29",
+      "2026-05-30",
+      "2026-05-31",
+      "2026-06-01",
+      "2026-06-02",
+      "2026-06-03",
+      "2026-06-04",
+      "2026-06-05",
+      "2026-06-06",
+      "2026-06-07",
+      "2026-06-08",
+      "2026-06-09",
+      "2026-06-10",
+      "2026-06-11",
+      "2026-06-12",
+      "2026-06-13",
+      "2026-06-14",
+      "2026-06-15",
+      "2026-06-16",
+      "2026-06-17",
+      "2026-06-18",
+      "2026-06-19",
+      "2026-06-20",
+      "2026-06-21",
+      "2026-06-22",
+      "2026-06-23",
+      "2026-06-24",
+      "2026-06-25",
+      "2026-06-26",
+      "2026-06-27",
+      "2026-06-28",
+      "2026-06-29",
+      "2026-06-30",
+      "2026-07-01",
+      "2026-07-02",
+      "2026-07-03",
+      "2026-07-04",
+      "2026-07-05",
+      "2026-07-06",
+      "2026-07-07"
+    ],
+    "seleccion": [
+      "2026-03-26",
+      "2026-03-27",
+      "2026-03-28",
+      "2026-03-29",
+      "2026-03-30",
+      "2026-03-31",
+      "2026-04-01",
+      "2026-04-03",
+      "2026-04-04",
+      "2026-04-10",
+      "2026-04-11",
+      "2026-04-17",
+      "2026-04-18",
+      "2026-04-20",
+      "2026-04-22",
+      "2026-04-23",
+      "2026-04-24",
+      "2026-04-25",
+      "2026-04-26",
+      "2026-04-28",
+      "2026-04-30",
+      "2026-05-02",
+      "2026-05-03",
+      "2026-05-04",
+      "2026-05-05",
+      "2026-05-06",
+      "2026-05-08",
+      "2026-05-09",
+      "2026-05-10",
+      "2026-05-11",
+      "2026-05-12",
+      "2026-05-15",
+      "2026-05-17",
+      "2026-05-18",
+      "2026-05-21",
+      "2026-05-22",
+      "2026-05-23",
+      "2026-05-24",
+      "2026-05-25",
+      "2026-05-27",
+      "2026-05-28",
+      "2026-05-29",
+      "2026-05-30",
+      "2026-05-31",
+      "2026-06-01",
+      "2026-06-02",
+      "2026-06-04",
+      "2026-06-05",
+      "2026-06-06",
+      "2026-06-07",
+      "2026-06-08",
+      "2026-06-09",
+      "2026-06-10",
+      "2026-06-11",
+      "2026-06-13",
+      "2026-06-14",
+      "2026-06-16",
+      "2026-06-17",
+      "2026-06-19",
+      "2026-06-20",
+      "2026-06-21",
+      "2026-06-22",
+      "2026-06-23",
+      "2026-06-24",
+      "2026-06-25",
+      "2026-06-27",
+      "2026-06-28",
+      "2026-06-29",
+      "2026-06-30",
+      "2026-07-01",
+      "2026-07-02",
+      "2026-07-03",
+      "2026-07-04",
+      "2026-07-05",
+      "2026-07-06",
+      "2026-07-07"
+    ]
+  },
+  "events_mentioned": {
+    "Cumpleaños de Fausto Vera (26 años)": [
+      "2026-03-26"
+    ],
+    "Amistoso internacional (Fecha FIFA): Argentina vs. Mauritania, 20:15 hs, La Bombonera, Buenos Aires.": [
+      "2026-03-27"
+    ],
+    "Argentina 5-0 Venezuela en Eliminatorias 2002. Goleada contundente en Buenos Aires.": [
+      "2026-03-27"
+    ],
+    "Argentina 4-0 Venezuela: debut oficial de Maradona como DT en Eliminatorias. Goles de Messi, Tevez, ": [
+      "2026-03-28"
+    ],
+    "Argentina 4-1 Chile en Eliminatorias rumbo a Corea/Japón 2002. Goles de Batistuta, Verón (2) y C. Ló": [
+      "2026-03-29"
+    ],
+    "Argentina campeón de América en Santiago de Chile.": [
+      "2026-03-30"
+    ],
+    "Amistoso internacional (Fecha FIFA): Argentina vs. Zambia, 20:15 hs, La Bombonera, Buenos Aires.": [
+      "2026-03-31"
+    ],
+    "Cumpleaños de César Sampaio (58 años)": [
+      "2026-03-31"
+    ],
+    "Bolivia 6-1 Argentina en La Paz: la peor derrota de Argentina en Eliminatorias. Papelón histórico ba": [
+      "2026-04-01"
+    ],
+    "Cumpleaños de Miralem Pjanić (36 años)": [
+      "2026-04-02"
+    ],
+    "Los Caras Sucias ganan la Copa América goleando a Brasil 3-0.": [
+      "2026-04-03"
+    ],
+    "Argentina campeón de América ante el Brasil campeón del mundo.": [
+      "2026-04-04"
+    ],
+    "Cumpleaños de Fernando Morientes (50 años)": [
+      "2026-04-05"
+    ],
+    "Cumpleaños de Nicolás González (28 años)": [
+      "2026-04-06"
+    ],
+    "Cumpleaños de Nahuel Molina (28 años)": [
+      "2026-04-06"
+    ],
+    "Cumpleaños de Bodo Illgner (59 años)": [
+      "2026-04-07"
+    ],
+    "Cumpleaños de Franck Ribéry (43 años)": [
+      "2026-04-07"
+    ],
+    "Cumpleaños de Grzegorz Lato (76 años)": [
+      "2026-04-08"
+    ],
+    "Cumpleaños de Giovani Lo Celso (30 años)": [
+      "2026-04-09"
+    ],
+    "Cumpleaños de Roberto Carlos (53 años)": [
+      "2026-04-10"
+    ],
+    "Cumpleaños de Thiago Alcántara (35 años)": [
+      "2026-04-11"
+    ],
+    "Cumpleaños de Bobby Moore (85 años)": [
+      "2026-04-12"
+    ],
+    "Cumpleaños de Rudi Völler (66 años)": [
+      "2026-04-13"
+    ],
+    "Cumpleaños de Carles Puyol (48 años)": [
+      "2026-04-13"
+    ],
+    "Cumpleaños de Matteo Guendouzi (27 años)": [
+      "2026-04-14"
+    ],
+    "Tragedia de Hillsborough: 97 hinchas de Liverpool mueren durante semifinal de FA Cup. Cambió la segu": [
+      "2026-04-15"
+    ],
+    "Cumpleaños de Matías Soulé (23 años)": [
+      "2026-04-15"
+    ],
+    "Cumpleaños de Freddie Ljungberg (49 años)": [
+      "2026-04-16"
+    ],
+    "Cumpleaños de Charles Aránguiz (37 años)": [
+      "2026-04-17"
+    ],
+    "Cumpleaños de Denzel Dumfries (30 años)": [
+      "2026-04-18"
+    ],
+    "Cumpleaños de Walter Samuel (48 años)": [
+      "2026-04-19"
+    ],
+    "Cumpleaños de Xavi Simons (23 años)": [
+      "2026-04-21"
+    ],
+    "Cumpleaños de Kaká (44 años)": [
+      "2026-04-22"
+    ],
+    "Cumpleaños de Kyle Beckerman (44 años)": [
+      "2026-04-23"
+    ],
+    "Cumpleaños de Jan Vertonghen (39 años)": [
+      "2026-04-24"
+    ],
+    "Bolivia 3-3 Argentina en Eliminatorias 2002. Empate dramático en la altura de La Paz.": [
+      "2026-04-25"
+    ],
+    "Cumpleaños de Thiago Almada (25 años)": [
+      "2026-04-26"
+    ],
+    "Venezuela 0-4 Argentina en Eliminatorias 2002. Goleada de visitante en Maracaibo.": [
+      "2026-04-26"
+    ],
+    "Cumpleaños de Cuti Romero (28 años)": [
+      "2026-04-27"
+    ],
+    "Cumpleaños de Diego Simeone (56 años)": [
+      "2026-04-28"
+    ],
+    "Argentina Campeón Mundial Sub-20 en Qatar.": [
+      "2026-04-28"
+    ],
+    "Cumpleaños de Tomás Palacios (23 años)": [
+      "2026-04-28"
+    ],
+    "Cumpleaños de Mateo Retegui (27 años)": [
+      "2026-04-29"
+    ],
+    "Cumpleaños de Marc-André ter Stegen (34 años)": [
+      "2026-04-30"
+    ],
+    "Cumpleaños de David Beckham (51 años)": [
+      "2026-05-02"
+    ],
+    "Cumpleaños de Ezequiel Lavezzi (41 años)": [
+      "2026-05-03"
+    ],
+    "Cumpleaños de Guillermo Barros Schelotto (53 años)": [
+      "2026-05-04"
+    ],
+    "Aniversario del fallecimiento de César Luis Menotti, DT campeón del mundo con Argentina en 1978.": [
+      "2026-05-05"
+    ],
+    "Cumpleaños de Juan Pablo Sorín (50 años)": [
+      "2026-05-05"
+    ],
+    "Cumpleaños de Dani Alves (43 años)": [
+      "2026-05-06"
+    ],
+    "Cumpleaños de Norman Whiteside (61 años)": [
+      "2026-05-07"
+    ],
+    "Cumpleaños de Franco Baresi (66 años)": [
+      "2026-05-08"
+    ],
+    "Cumpleaños de Cláudio Taffarel (60 años)": [
+      "2026-05-08"
+    ],
+    "Argentina derrota a Inglaterra en Wembley por primera vez (extraoficial).": [
+      "2026-05-09"
+    ],
+    "Cumpleaños de Chino Garcé (43 años)": [
+      "2026-05-10"
+    ],
+    "Cumpleaños de Martínez Quarta (30 años)": [
+      "2026-05-10"
+    ],
+    "Cumpleaños de Marcos Senesi (29 años)": [
+      "2026-05-10"
+    ],
+    "Cumpleaños de Andrés Iniesta (42 años)": [
+      "2026-05-11"
+    ],
+    "Cumpleaños de Marcelo Vieira (38 años)": [
+      "2026-05-12"
+    ],
+    "Histórica victoria 3-1 ante Inglaterra con el 'gol imposible' de Ernesto Grillo.": [
+      "2026-05-14"
+    ],
+    "Cumpleaños de Luis Monti (125 años)": [
+      "2026-05-15"
+    ],
+    "Primer partido de la historia de la Selección Argentina (3-2 vs Uruguay).": [
+      "2026-05-16"
+    ],
+    "Cumpleaños de Lionel Scaloni (48 años)": [
+      "2026-05-16"
+    ],
+    "Cumpleaños de Luca Toni (49 años)": [
+      "2026-05-17"
+    ],
+    "Cumpleaños de Nery Pumpido (64 años)": [
+      "2026-05-18"
+    ],
+    "Menotti deja a Maradona fuera de la lista final para el Mundial 78.": [
+      "2026-05-19"
+    ],
+    "Cumpleaños de Diego Forlán (47 años)": [
+      "2026-05-19"
+    ],
+    "Cumpleaños de Gerónimo Rulli (34 años)": [
+      "2026-05-20"
+    ],
+    "Fundación de la FIFA en París. Día histórico que sentó las bases del fútbol organizado a nivel mundi": [
+      "2026-05-21"
+    ],
+    "Cumpleaños de Mario Mandžukić (40 años)": [
+      "2026-05-21"
+    ],
+    "Cumpleaños de George Best (80 años)": [
+      "2026-05-22"
+    ],
+    "Cumpleaños de Arturo Vidal (39 años)": [
+      "2026-05-22"
+    ],
+    "Cumpleaños de Daniele Massaro (65 años)": [
+      "2026-05-23"
+    ],
+    "Cumpleaños de Rodrigo De Paul (32 años)": [
+      "2026-05-24"
+    ],
+    "Inauguración del Estadio Ciudad de La Plata con Selección.": [
+      "2026-05-24"
+    ],
+    "Dia de la Revolucion de Mayo. El 25 de mayo de 1810 la Primera Junta de Gobierno marco el inicio del": [
+      "2026-05-25"
+    ],
+    "Cumpleaños de Daniel Passarella (73 años)": [
+      "2026-05-25"
+    ],
+    "Argentina derrota a Chile 3-1 en la Copa Centenario Revolución de Mayo.": [
+      "2026-05-25"
+    ],
+    "Cumpleaños de Matt Busby (117 años)": [
+      "2026-05-26"
+    ],
+    "Debut y eliminación de Argentina en el Mundial de Italia 1934 (2-3 vs Suecia).": [
+      "2026-05-27"
+    ],
+    "Cumpleaños de Facundo Medina (27 años)": [
+      "2026-05-28"
+    ],
+    "Cumpleaños de Roberto Di Matteo (56 años)": [
+      "2026-05-29"
+    ],
+    "Cumpleaños de Sergio Batista (64 años)": [
+      "2026-05-30"
+    ],
+    "Argentina 1-0 Bulgaria en el debut de Chile 62.": [
+      "2026-05-30"
+    ],
+    "Cumpleaños de Marco Reus (37 años)": [
+      "2026-05-31"
+    ],
+    "Argentina gana la Finalissima goleando 3-0 a Italia en Wembley.": [
+      "2026-06-01"
+    ],
+    "Cumpleaños de Abel Balbo (60 años)": [
+      "2026-06-01"
+    ],
+    "Debut en el Mundial 78 con victoria 2-1 ante Hungría.": [
+      "2026-06-02"
+    ],
+    "Primer gol de Maradona en la Selección Mayor (vs Escocia).": [
+      "2026-06-02"
+    ],
+    "Cumpleaños de Sergio Agüero (38 años)": [
+      "2026-06-02"
+    ],
+    "Argentina debuta ganando 2-1 a Hungría.": [
+      "2026-06-02"
+    ],
+    "Debut en México 86: Argentina 3-1 Corea del Sur.": [
+      "2026-06-02"
+    ],
+    "Último gol de Batistuta en mundiales (1-0 vs Nigeria).": [
+      "2026-06-02"
+    ],
+    "Argentina gana la Copa de las Naciones en Brasil venciendo a Pelé.": [
+      "2026-06-03"
+    ],
+    "Argentina 3-0 Colombia en Eliminatorias 2002. Victoria sólida de local.": [
+      "2026-06-03"
+    ],
+    "Argentina 1-0 Bolivia en Eliminatorias 2002. Victoria ajustada en Buenos Aires.": [
+      "2026-06-04"
+    ],
+    "Argentina 1-1 Italia con golazo de Diego.": [
+      "2026-06-05"
+    ],
+    "Messi marca 5 goles en un solo partido ante Estonia.": [
+      "2026-06-05"
+    ],
+    "Argentina 2-1 Francia en fase de grupos.": [
+      "2026-06-06"
+    ],
+    "Argentina 1-0 Colombia en Eliminatorias 2010. Gol de Daniel Díaz en el Monumental.": [
+      "2026-06-06"
+    ],
+    "Cumpleaños de Cafú (56 años)": [
+      "2026-06-07"
+    ],
+    "Cumpleaños de Javier Mascherano (42 años)": [
+      "2026-06-08"
+    ],
+    "Sorpresiva derrota en el debut de Italia 90 ante Camerún (0-1).": [
+      "2026-06-08"
+    ],
+    "Argentina 1-3 Alemania Federal en Suecia.": [
+      "2026-06-08"
+    ],
+    "Hat-trick de Messi a Brasil en el amistoso 4-3 en New Jersey.": [
+      "2026-06-09"
+    ],
+    "Argentina pierde final olímpica en Ámsterdam ante Uruguay.": [
+      "2026-06-10"
+    ],
+    "Argentina 2-0 Bulgaria para asegurar el primer puesto.": [
+      "2026-06-10"
+    ],
+    "Debut en Alemania 2006: Argentina 2-1 Costa de Marfil.": [
+      "2026-06-10"
+    ],
+    "Ecuador 2-0 Argentina en Quito por Eliminatorias 2010. Derrota en la altura bajo Maradona.": [
+      "2026-06-10"
+    ],
+    "Argentina cae 0-1 ante Italia y debe ir a Rosario.": [
+      "2026-06-10"
+    ],
+    "Inauguración del Mundial 2026: México vs Sudáfrica en el Estadio Azteca, Ciudad de México.": [
+      "2026-06-11"
+    ],
+    "Argentina 3-1 Irlanda del Norte.": [
+      "2026-06-11"
+    ],
+    "Argentina gana la Copa Independencia en Brasil.": [
+      "2026-06-11"
+    ],
+    "Argentina 0-0 Ecuador en el debut de la Copa América 1997 en Bolivia.": [
+      "2026-06-11"
+    ],
+    "Eliminación en primera fase de Corea-Japón tras empatar con Suecia.": [
+      "2026-06-12"
+    ],
+    "Debut en Sudáfrica 2010: Argentina 1-0 Nigeria.": [
+      "2026-06-12"
+    ],
+    "Mundial 2026 - Jornada 1 de fase de grupos. Primeros partidos del torneo.": [
+      "2026-06-12"
+    ],
+    "Argentina derrota a Uruguay 4-1 y gana la Copa Centenario.": [
+      "2026-06-12"
+    ],
+    "Debut en España 82: derrota 1-0 ante Bélgica.": [
+      "2026-06-13"
+    ],
+    "Lesión de Pumpido y entrada de Sergio Goycochea al Mundial.": [
+      "2026-06-13"
+    ],
+    "Mundial 2026 - Continúa la fase de grupos con más debuts.": [
+      "2026-06-13"
+    ],
+    "Argentina 2-0 Polonia en el Gigante de Arroyito.": [
+      "2026-06-14"
+    ],
+    "Mundial 2026 - Fase de grupos, jornada 1 en pleno desarrollo.": [
+      "2026-06-14"
+    ],
+    "Inicio de la Copa América que terminaría con el 'Maracanazo'.": [
+      "2026-06-14"
+    ],
+    "El 'Desastre de Suecia': Argentina eliminada tras perder 6-1 con Checoslovaquia.": [
+      "2026-06-15"
+    ],
+    "Messi vuelve al gol en mundiales ante Bosnia tras 8 años.": [
+      "2026-06-15"
+    ],
+    "Mundial 2026 - Fase de grupos, cierran los debuts de jornada 1.": [
+      "2026-06-15"
+    ],
+    "Mundial 2026 - Grupo J: Argentina vs Argelia, 22:00 (hora argentina), Arrowhead Stadium, Kansas City": [
+      "2026-06-16"
+    ],
+    "Debut y primer gol de Messi en mundiales (6-0 vs Serbia y Montenegro).": [
+      "2026-06-16"
+    ],
+    "Victoria 1-0 ante Uruguay en octavos de final con gol de Pasculli.": [
+      "2026-06-16"
+    ],
+    "Empate 1-1 con Islandia y penal errado de Messi.": [
+      "2026-06-16"
+    ],
+    "Hat-trick del Pipita ante Corea del Sur (4-1).": [
+      "2026-06-17"
+    ],
+    "Mundial 2026 - Fase de grupos, jornada 2 en curso.": [
+      "2026-06-17"
+    ],
+    "Empate 0-0 entre Argentina y Brasil en la 'Batalla del Gigante'.": [
+      "2026-06-18"
+    ],
+    "Argentina 1-1 Rumania y clasificación como mejor tercero.": [
+      "2026-06-18"
+    ],
+    "Mundial 2026 - Fase de grupos, jornada 2.": [
+      "2026-06-18",
+      "2026-06-19",
+      "2026-06-20",
+      "2026-06-21"
+    ],
+    "Argentina 4-1 Hungría con doblete de Diego.": [
+      "2026-06-18"
+    ],
+    "Cumpleaños del exarquero Agustín Marchesín.": [
+      "2026-06-18"
+    ],
+    "Argentina 1-1 Italia en Alemania 74.": [
+      "2026-06-19"
+    ],
+    "Dia de la Bandera Nacional. Se conmemora el fallecimiento de Manuel Belgrano, creador de la bandera ": [
+      "2026-06-20"
+    ],
+    "Inicio de la Copa América de Estados Unidos 2024.": [
+      "2026-06-20"
+    ],
+    "Goleada 6-0 a Perú para clasificar a la final del Mundial.": [
+      "2026-06-21"
+    ],
+    "Dolorosa caída 0-3 ante Croacia en Rusia 2018.": [
+      "2026-06-21"
+    ],
+    "Grito de Maradona a la cámara tras golazo a Grecia en el debut.": [
+      "2026-06-21"
+    ],
+    "Gol agónico de Messi a Irán en el minuto 91.": [
+      "2026-06-21"
+    ],
+    "Argentina 1-0 Paraguay con gol del Papu.": [
+      "2026-06-21"
+    ],
+    "Mundial 2026 - Grupo J: Argentina vs Austria, 14:00 (hora argentina), AT&T Stadium, Dallas.": [
+      "2026-06-22"
+    ],
+    "La 'Mano de Dios' y el 'Gol del Siglo' contra Inglaterra.": [
+      "2026-06-22"
+    ],
+    "Gol de Palermo a Grecia: el debutante más veterano en marcar en un mundial.": [
+      "2026-06-22"
+    ],
+    "Cumpleaños de Lucho González (40 años)": [
+      "2026-06-22"
+    ],
+    "Mundial 2026 - Fase de grupos, jornada 3.": [
+      "2026-06-23",
+      "2026-06-24"
+    ],
+    "Argentina 4-1 Haití para pasar de ronda.": [
+      "2026-06-23"
+    ],
+    "Argentina 2-0 El Salvador.": [
+      "2026-06-23"
+    ],
+    "Cumpleaños de Lionel Messi (39 años)": [
+      "2026-06-24"
+    ],
+    "Argentina elimina a Brasil en octavos con el gol de Caniggia tras pase de Diego.": [
+      "2026-06-24"
+    ],
+    "Golazo inolvidable de Maxi Rodríguez a México en tiempo extra.": [
+      "2026-06-24"
+    ],
+    "Cumpleaños de Jorge Burruchaga (64 años)": [
+      "2026-06-24"
+    ],
+    "Argentina Campeón del Mundo por primera vez (3-1 vs Holanda).": [
+      "2026-06-25"
+    ],
+    "Dos goles magistrales de Diego a Bélgica en semifinales.": [
+      "2026-06-25"
+    ],
+    "Último partido de Diego en la Selección (2-1 vs Nigeria).": [
+      "2026-06-25"
+    ],
+    "Argentina 3-2 Nigeria con gol de rodilla de Marcos Rojo.": [
+      "2026-06-25"
+    ],
+    "Mundial 2026 - Fase de grupos, cierre de jornada 3.": [
+      "2026-06-25"
+    ],
+    "Messi anuncia su renuncia temporal tras perder la final de Copa América Centenario.": [
+      "2026-06-26"
+    ],
+    "Gol agónico de Rojo a Nigeria para pasar a octavos.": [
+      "2026-06-26"
+    ],
+    "Victoria 1-0 ante Croacia para cerrar fase de grupos perfecta en Francia 98.": [
+      "2026-06-26"
+    ],
+    "Mundial 2026 - Últimos partidos de fase de grupos.": [
+      "2026-06-26"
+    ],
+    "Argentina sufre la exhibición del Fútbol Total de Holanda (0-4).": [
+      "2026-06-26"
+    ],
+    "Mundial 2026 - Grupo J: Argentina vs Jordania, 23:00 (hora argentina), AT&T Stadium, Dallas.": [
+      "2026-06-27"
+    ],
+    "Victoria 3-1 ante México en octavos con golazo del Apache.": [
+      "2026-06-27"
+    ],
+    "Mundial 2026 - Comienzan los 32avos de final.": [
+      "2026-06-28"
+    ],
+    "Goleada 4-1 a Bolivia con doblete de Messi.": [
+      "2026-06-28"
+    ],
+    "Argentina Campeón del Mundo por segunda vez (3-2 vs Alemania).": [
+      "2026-06-29"
+    ],
+    "Cumpleaños de Leandro Paredes (33 años)": [
+      "2026-06-29"
+    ],
+    "Mundial 2026 - 32avos de final, día 2.": [
+      "2026-06-29"
+    ],
+    "Argentina 1-2 Italia en segunda ronda.": [
+      "2026-06-29"
+    ],
+    "Argentina cae 4-1 ante Brasil en final de Confederaciones.": [
+      "2026-06-29"
+    ],
+    "Clasificación dramática a México 86 con el gol de Gareca tras jugada de Passarella.": [
+      "2026-06-30"
+    ],
+    "Doping positivo de Maradona: 'Me cortaron las piernas'.": [
+      "2026-06-30"
+    ],
+    "Argentina elimina a Inglaterra por penales con atajadas del 'Lechuga' Roa.": [
+      "2026-06-30"
+    ],
+    "Eliminación ante Alemania por penales (Messi se quedó en el banco).": [
+      "2026-06-30"
+    ],
+    "Eliminación de Rusia 2018 ante Francia (4-3).": [
+      "2026-06-30"
+    ],
+    "Mundial 2026 - 32avos de final, día 3.": [
+      "2026-06-30"
+    ],
+    "Goycochea héroe en penales ante Yugoslavia.": [
+      "2026-06-30"
+    ],
+    "Mundial 2026 - 32avos de final, día 4.": [
+      "2026-07-01"
+    ],
+    "Cumpleaños de Alejandro Garnacho (22 años)": [
+      "2026-07-01"
+    ],
+    "Gol de Di María a Suiza en el último minuto del suplementario.": [
+      "2026-07-01"
+    ],
+    "Inauguración de la primera Copa América (Sudamericano) en Argentina.": [
+      "2026-07-02"
+    ],
+    "Argentina Campeón Mundial Sub-20 en Holanda con Messi figura.": [
+      "2026-07-02"
+    ],
+    "Mundial 2026 - Últimos 32avos de final.": [
+      "2026-07-02"
+    ],
+    "Maradona expulsado ante Brasil y eliminación del Mundial 82.": [
+      "2026-07-02"
+    ],
+    "Argentina elimina a Italia por penales y pasa a la final.": [
+      "2026-07-03"
+    ],
+    "Dura eliminación de Sudáfrica 2010 tras caer 4-0 con Alemania.": [
+      "2026-07-03"
+    ],
+    "Eliminación de USA 94 tras perder 3-2 con Rumania.": [
+      "2026-07-03"
+    ],
+    "Goleada 3-0 a Ecuador con un Messi estelar.": [
+      "2026-07-03"
+    ],
+    "Mundial 2026 - Día de descanso antes de octavos de final.": [
+      "2026-07-03"
+    ],
+    "Cumpleaños de Alfredo Di Stéfano (100 años)": [
+      "2026-07-04"
+    ],
+    "Argentina bicampeón de América venciendo 2-1 a México con dos goles de Bati.": [
+      "2026-07-04"
+    ],
+    "Mundial 2026 - Comienzan los octavos de final.": [
+      "2026-07-04"
+    ],
+    "Eliminación ante Holanda con el golazo de Bergkamp en el último minuto.": [
+      "2026-07-04"
+    ],
+    "Argentina pierde final de Copa América ante Chile por penales.": [
+      "2026-07-04"
+    ],
+    "Dibu vuelve a ser héroe en penales ante Ecuador.": [
+      "2026-07-04"
+    ],
+    "Mundial 2026 - Octavos de final, día 2.": [
+      "2026-07-05"
+    ],
+    "Argentina Campeón Mundial Sub-20 en Malasia.": [
+      "2026-07-05"
+    ],
+    "Victoria 1-0 ante Bélgica y regreso a semifinales tras 24 años.": [
+      "2026-07-05"
+    ],
+    "'Mirá que te como hermano': Dibu brilla en penales ante Colombia.": [
+      "2026-07-06"
+    ],
+    "Mundial 2026 - Octavos de final, día 3.": [
+      "2026-07-06"
+    ],
+    "Mundial 2026 - Cierran los octavos de final (cruces por definir).": [
+      "2026-07-07"
+    ]
+  },
+  "news_topics": {
+    "¿es para preocuparse el partido de argentina ante ": [
+      "2026-03-30"
+    ],
+    "la seleccion argentina se despide de la bombonera ": [
+      "2026-03-31"
+    ],
+    "argentina vs. zambia, por la fecha fifa en la bomb": [
+      "2026-04-01"
+    ],
+    "el encuentro de messi con un fan que dejo un imper": [
+      "2026-04-03"
+    ],
+    "boca se hizo fuerte en cordoba y vencio a talleres": [
+      "2026-04-03"
+    ],
+    "fixture y horarios de los pumas 7s en el seven de ": [
+      "2026-04-04"
+    ],
+    "¿valentin barco a chelsea? lo que se sabe": [
+      "2026-04-04"
+    ],
+    "una escalera a primera: los favores al poder de la": [
+      "2026-04-06"
+    ],
+    "lionel messi estreno el nu stadium con un golazo y": [
+      "2026-04-06"
+    ],
+    "los equipos argentinos arrancan a contramano ante ": [
+      "2026-04-10"
+    ],
+    "di maria tuvo un gran partido, pero central no pud": [
+      "2026-04-10"
+    ],
+    "buenas noticias para scaloni: un campeon del mundo": [
+      "2026-04-11"
+    ],
+    "la seleccion argentina confirmo amistosos ante hon": [
+      "2026-04-11"
+    ],
+    "la lista de scaloni para el mundial 2026: este es ": [
+      "2026-04-17"
+    ],
+    "por donde ver el mundial 2026: la multinacional qu": [
+      "2026-04-19"
+    ],
+    "enzo fernandez encendio las alarmas por una lesion": [
+      "2026-04-20"
+    ],
+    "¡uruguay al mundial! la seleccion femenina obtuvo ": [
+      "2026-04-20"
+    ],
+    "mundial 2026: cuanto sale ir a ver a la seleccion ": [
+      "2026-04-22"
+    ],
+    "asi esta la tabla de goleadores del futbol argenti": [
+      "2026-04-22"
+    ],
+    "messi en las puertas del mundial, entre el silenci": [
+      "2026-04-24"
+    ],
+    "sufre brasil: estevao se desgarro y esta a un paso": [
+      "2026-04-24"
+    ],
+    "mundial 2026: argentina, todo lo que debes de sabe": [
+      "2026-04-25"
+    ],
+    "bruno fernandes: \"ojala ganemos este mundial por c": [
+      "2026-04-26"
+    ],
+    "partidos de hoy de la liga profesional argentina: ": [
+      "2026-04-26"
+    ],
+    "'loco' abreu aconseja a gilberto mora disfrutar de": [
+      "2026-04-27"
+    ],
+    "la fifa anuncia los 17 partidos de la fase de grup": [
+      "2026-04-30"
+    ],
+    "el grupo america lanza \"guardianes de la gloria\", ": [
+      "2026-05-01"
+    ],
+    "rosario central gano en venezuela con el primer go": [
+      "2026-05-01"
+    ],
+    "ultima llamada a griezmann para ser el visitante q": [
+      "2026-05-02"
+    ],
+    "nacio en espana, pero “siente como un argentino”: ": [
+      "2026-05-02"
+    ],
+    "el impactante cambio de apariencia de un exjugador": [
+      "2026-05-03"
+    ],
+    "furor por las figuritas del mundial: todos los arg": [
+      "2026-05-04"
+    ],
+    "el mundial de futbol ya ha empezado: panini pone a": [
+      "2026-05-05"
+    ],
+    "es un pueblo brasilero, pero sus habitantes hincha": [
+      "2026-05-06"
+    ],
+    "partidos de la seleccion argentina en el mundial 2": [
+      "2026-05-06"
+    ],
+    "boca sufre por los arqueros: se lesiono leandro br": [
+      "2026-05-07"
+    ],
+    "mundial 2026: preocupacion en estados unidos por l": [
+      "2026-05-08"
+    ],
+    "\"dai dai\": shakira presenta la cancion oficial del": [
+      "2026-05-09"
+    ],
+    "lionel messi dijo cuales son sus selecciones favor": [
+      "2026-05-10"
+    ],
+    "nahuel molina se desgarro en atletico de madrid co": [
+      "2026-05-12"
+    ],
+    "el mundial de marcelo tinelli": [
+      "2026-05-13"
+    ],
+    "mundial: ¿hasta cuando tiene tiempo bielsa de envi": [
+      "2026-05-13"
+    ],
+    "mundial 2026: las fechas clave para conocer a los ": [
+      "2026-05-14"
+    ],
+    "david pisonero busca un milagro mundialista ante l": [
+      "2026-05-15"
+    ],
+    "la lista preliminar de argentina para el mundial 2": [
+      "2026-05-15"
+    ],
+    "el gobierno puso a disposicion de ee.uu. la lista ": [
+      "2026-05-16"
+    ],
+    "roger martinez apunto contra nestor lorenzo tras q": [
+      "2026-05-16"
+    ],
+    "uno de los mas grandes de argentina quiere recuper": [
+      "2026-05-17"
+    ],
+    "como ver el mundial: la tv argentina se prepara pa": [
+      "2026-05-17"
+    ],
+    "messi celebra el primer paso de la ue cornella en ": [
+      "2026-05-18"
+    ],
+    "la seleccion argentina incorpora ia a su juego": [
+      "2026-05-21"
+    ],
+    "el camino de la seleccion argentina en el mundial ": [
+      "2026-05-22"
+    ],
+    "marcelo bielsa le puso fecha de vencimiento a su c": [
+      "2026-05-23"
+    ],
+    "convocatoria de espana para el mundial de futbol 2": [
+      "2026-05-26"
+    ],
+    "mundial 2026, en vivo: la lesion de messi y la lis": [
+      "2026-05-28"
+    ],
+    "lo celso estara en el escaparate del mundial y amp": [
+      "2026-05-29"
+    ],
+    "lo celso podra debutar en un mundial a sus 30 anos": [
+      "2026-05-30"
+    ],
+    "argentina anuncia su lista para el mundial 2026: m": [
+      "2026-05-30"
+    ],
+    "argentina tuvo su ultimo entrenamiento en kansas a": [
+      "2026-06-05"
+    ],
+    "el tratamiento especial que realiza julian alvarez": [
+      "2026-06-05"
+    ],
+    "espana ganara la copa mundial de la fifa 2026 segu": [
+      "2026-06-10"
+    ],
+    "argentina vs. islandia, por un amistoso internacio": [
+      "2026-06-10"
+    ],
+    "arranca el mundial: un azteca de leyenda, presion ": [
+      "2026-06-12"
+    ],
+    "mexico en el mundial 2026: alineacion probable, co": [
+      "2026-06-12"
+    ],
+    "en que canal pasan canada vs. bosnia por el mundia": [
+      "2026-06-13"
+    ],
+    "el mas bajo juega en chile y cristiano es uno de l": [
+      "2026-06-14"
+    ],
+    "szymon marciniak sera el arbitro del debut de arge": [
+      "2026-06-14"
+    ],
+    "partidos de hoy del mundial 2026, domingo 14 de ju": [
+      "2026-06-15"
+    ],
+    "el choripan argentino desafia a la hamburguesa en ": [
+      "2026-06-15"
+    ],
+    "la lista definitiva. ellas integran la “hinchada d": [
+      "2026-06-17"
+    ],
+    "mundial 2026: los medios internacionales se hacen ": [
+      "2026-06-18"
+    ],
+    "balance del mundial (1 jornada): africa y asia ace": [
+      "2026-06-19"
+    ],
+    "un deportologo explico en detalle que son y cuales": [
+      "2026-06-20",
+      "2026-07-04"
+    ],
+    "todo lo que dejo la primera fecha de la fase de gr": [
+      "2026-06-21"
+    ],
+    "partido por partido: horarios de la seleccion arge": [
+      "2026-06-24"
+    ],
+    "partidos de hoy del mundial 2026, jueves 25 de jun": [
+      "2026-06-26"
+    ],
+    "la polemica que rodea al egipto-iran en el mundial": [
+      "2026-06-27"
+    ],
+    "partidos de hoy del mundial 2026, lunes 29 de juni": [
+      "2026-06-30"
+    ],
+    "inglaterra - rd congo: horario y donde ver hoy por": [
+      "2026-07-02"
+    ],
+    "mexicanos perciben a francia o a mexico ganador de": [
+      "2026-07-03"
+    ],
+    "alineacion probable del argentina - cabo verde en ": [
+      "2026-07-03"
+    ],
+    "el gobierno de cabo verde elogia la \"grandeza de a": [
+      "2026-07-05"
+    ],
+    "cabo verde dejo el mundial con episodios memorable": [
+      "2026-07-06"
+    ]
+  },
+  "phrases_used": [],
+  "facts_used": {}
+}

@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# Variables de entorno (nunca subir al repo; pueden contener secretos)
+.env
+.env.*
+.env.local
+
+# Archivos temporales
+tmp/
+*.tmp
+*.log
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test cache
+.pytest_cache/
+
+# Cursor IDE
+.cursor/
+
+# Claude (todo ignorado salvo routines versionados — agentes programados)
+.claude/*
+!.claude/routines/
+.claude/routines/*
+!.claude/routines/*.md
+
+# Informes (mantener estructura pero no datos sensibles)
+# reports/*.json
+# Descomentar si no quieres versionar los informes

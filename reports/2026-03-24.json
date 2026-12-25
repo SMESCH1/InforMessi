@@ -1,0 +1,44 @@
+{
+  "date": "2026-03-24",
+  "generated_at": "2026-03-22T22:29:50.498053",
+  "data": {
+    "date": "2026-03-24",
+    "mundial_2026_start": "2026-06-11",
+    "days_remaining": 79,
+    "events": [
+      {
+        "date": "1947-03-24",
+        "type": "birthday",
+        "priority": "medium",
+        "person": "Archie Gemmill",
+        "age": 79,
+        "description": "Cumpleaños de Archie Gemmill (79 años)"
+      }
+    ],
+    "news": [
+      {
+        "title": "Liga Profesional de Fútbol",
+        "description": "",
+        "url": "https://www.tycsports.com/liga-profesional-de-futbol.html",
+        "source": "TyC Sports",
+        "published_at": "2026-03-24T14:36:55.868160"
+      },
+      {
+        "title": "Golpazo para el Inter Miami de Messi: empate y temprana eliminación en la Concachampions",
+        "description": "",
+        "url": "https://www.tycsports.com/liga-de-campeones-de-la-concacaf/concacaf-copa-de-campeones-concacaf-2026-inter-miami-vs-nashville-sc-llave-5-id718970.html",
+        "source": "TyC Sports",
+        "published_at": "2026-03-24T14:36:55.868348"
+      }
+    ]
+  },
+  "message": "Buenos días 🇦🇷\n\nFaltan 79 días para el Mundial 2026 ⚽\n\nDato del día: Hoy Archie Gemmill cumple 79 años. El destacado exfutbolista escocés es recordado por su destacada carrera en el Celtic y la selección de Escocia 🏆\n\nCoronados de gloria vivamos 🩵🤍🩵",
+  "status": "published",
+  "updated_at": "2026-03-23T21:17:13.264774",
+  "published_at": "2026-03-25T14:36:47.274184",
+  "pre_approved": true,
+  "pre_approved_at": "2026-03-23T21:17:15.392306",
+  "edited_manually": true,
+  "edited_at": "2026-03-23T21:17:13.264978",
+  "auto_published": true
+}
